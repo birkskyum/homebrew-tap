@@ -5,23 +5,23 @@ class Manby < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/birkskyum/manby/releases/download/v0.2.14/manby-aarch64-apple-darwin.tar.gz"
-      sha256 "b448ce3865b08be2e184369f01211917c65cd13293802e3285121f4cc9f1bdd6"
+      url "https://github.com/birkskyum/manby/releases/download/v0.2.15/manby-aarch64-apple-darwin.tar.gz"
+      sha256 "9d96038cd5a3cb3569bea8a0d6d503b1ab6ee754b4bab82e40fce421eb068984"
     end
     on_intel do
-      url "https://github.com/birkskyum/manby/releases/download/v0.2.14/manby-x86_64-apple-darwin.tar.gz"
-      sha256 "5f0b626d832a095d2a9bb7466c3644d36b059662cd675d54651bed7c56f4b002"
+      url "https://github.com/birkskyum/manby/releases/download/v0.2.15/manby-x86_64-apple-darwin.tar.gz"
+      sha256 "f2fce3c62de09af9284ea420e4016126007d023cf50f9a4ce4e5752d9ea5dec7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/birkskyum/manby/releases/download/v0.2.14/manby-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "36d998aeb190c2b5b2023d4d62604fa80c904b12fb1ec64d03270b066cd34ff8"
+      url "https://github.com/birkskyum/manby/releases/download/v0.2.15/manby-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6e25209f55cc51b4c2f7424d018d02de161e73fd4acf97cf84fb3a59516d76a5"
     end
     on_intel do
-      url "https://github.com/birkskyum/manby/releases/download/v0.2.14/manby-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8ce6b37ca727ecaad45813236679ec7e1cd598dbb5f129dfa8bf5df73b250cc6"
+      url "https://github.com/birkskyum/manby/releases/download/v0.2.15/manby-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d2b64a9a50ca36b987e7cb7fd3cdca759e0c66e129f957cbe8b50302c0cda397"
     end
   end
 
